@@ -2,7 +2,7 @@
 
 ### Olá, eu sou o Erick Patrick 👋
 
-Estudante de **Ciência da Computação na UNIFG**, focado em **backend com Java e Spring Boot**. Busco minha primeira oportunidade em TI — hoje trabalho como Assistente Administrativo e, fora do expediente, estou construindo projetos, estudando e participando da comunidade.
+Estudante de **Ciência da Computação na UNIFG**, com foco em **backend com Java e Spring Boot** — e com interesse também em front-end, infraestrutura e outras áreas de TI. Busco minha primeira oportunidade em TI — hoje trabalho como Assistente Administrativo e, fora do expediente, estou construindo projetos, estudando e participando da comunidade.
 
 - 🎓 Ciência da Computação — UNIFG
 - 💼 Assistente Administrativo na DM Consultoria e Assessoria Empresarial Ltda
