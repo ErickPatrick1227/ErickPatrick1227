@@ -33,6 +33,7 @@ Estudante de **Ciência da Computação na UNIFG**, focado em **backend com Java
 | [Desafio_PicPay](https://github.com/ErickPatrick1227/Desafio_PicPay) | Desafio de backend — API inspirada no PicPay | Java, Spring Boot, Docker |
 | [Desafio_Backend_Magalu](https://github.com/ErickPatrick1227/Desafio_Backend_Magalu) | Desafio de backend — Magalu | Java, Spring Boot, Docker |
 | [Sistema_Bancario_FullStack](https://github.com/ErickPatrick1227/Sistema_Bancario_FullStack) | Sistema bancário full stack | Python, HTML, CSS, JavaScript |
+| [Padaria Pão do Amanhã](https://github.com/Michael-M-Maciel/Projeto_sistema_padaria_pao_do_amanha) | Sistema de delivery para padaria — projeto em equipe (UNIFG); minha contribuição: autenticação e segurança (cadastro, login, JWT, proteção de rotas e testes) | Java, Spring Boot, Spring Security, JWT |
 
 ---
 
